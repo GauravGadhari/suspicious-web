@@ -39,7 +39,9 @@ export default function RedirectPage({ params }: { params: Promise<{ path: strin
           Open App
         </a>
         <a 
-          href="/"
+          href="https://play.google.com/store/apps/details?id=com.suspicious.app"
+          target="_blank" 
+          rel="noopener noreferrer"
           className="block w-full bg-[#2C2C2E] hover:bg-[#3A3A3C] text-white font-bold py-4 rounded-2xl transition-all active:scale-95"
         >
           Download App
