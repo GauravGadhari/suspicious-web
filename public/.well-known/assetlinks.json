@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.suspicious.app",
+      "sha256_cert_fingerprints": [
+        "1F:58:75:48:4B:A3:9D:A4:C9:1A:66:E7:77:47:42:81:0E:9E:59:8B:F6:B9:14:52:70:58:36:6A:13:FF:0C:D5",
+        "12:F4:67:ED:5D:AD:61:DF:30:AB:5C:76:40:F3:2C:8C:51:72:5D:A2:79:DC:09:07:22:03:6E:74:FC:97:21:F2"
+      ]
+    }
+  }
+]
