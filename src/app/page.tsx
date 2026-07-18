@@ -13,7 +13,7 @@ export default function Home() {
             </div>
             <span className="font-bold text-xl tracking-tight">Suspicious</span>
           </div>
-          <a href="#download" className="bg-white text-black px-6 py-2.5 rounded-full font-semibold hover:bg-gray-200 transition-colors">
+          <a href="https://play.google.com/store/apps/details?id=com.suspicious.app" target="_blank" rel="noopener noreferrer" className="bg-white text-black px-6 py-2.5 rounded-full font-semibold hover:bg-gray-200 transition-colors">
             Get the App
           </a>
         </div>
@@ -32,7 +32,7 @@ export default function Home() {
             The ultimate multiplayer party game app. Play Word Bomb, UNO, and Draw & Guess with your friends. Warning: may cause intense yelling.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#download" className="w-full sm:w-auto bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-transform active:scale-95 flex items-center justify-center gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.suspicious.app" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-2xl font-bold text-lg transition-transform active:scale-95 flex items-center justify-center gap-3">
               <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M17.523 15.3414C17.523 17.5322 19.3364 18.2393 19.3621 18.2494C19.3402 18.3248 19.0805 19.2319 18.4414 20.1705C17.8863 20.985 17.3005 21.7958 16.3934 21.8159C15.5033 21.836 15.2031 21.2829 14.1843 21.2829C13.1654 21.2829 12.8258 21.7958 11.9749 21.836C11.0848 21.8763 10.4042 20.9427 9.849 20.1303C8.68115 18.4239 7.79508 15.4219 8.40417 13.3444C8.70588 12.3025 9.44521 11.4317 10.4168 10.9238C11.2878 10.4682 12.1388 10.4903 12.6599 10.4903C13.6888 10.4903 14.4984 10.9882 15.018 11.3643C15.6887 10.597 16.7176 10.3708 17.1504 10.3305C17.2003 10.3283 17.523 10.3414 17.523 15.3414ZM14.8116 7.97341C15.3081 7.37502 15.6321 6.54131 15.5412 5.69854C14.8123 5.72765 13.9103 6.18529 13.3931 6.80415C12.9375 7.34823 12.5532 8.21206 12.6635 9.03456C13.4735 9.09689 14.315 8.57179 14.8116 7.97341Z"/></svg>
               Download for Android
             </a>
